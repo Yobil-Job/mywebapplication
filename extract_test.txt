@@ -1,0 +1,66 @@
+Pages: 5
+
+--- Page 1 (587 chars) ---
+CONSTRUCTION CONTRACT
+Project: Skyline Tower Complex
+Location: Dubai, United Arab Emirates
+Contractor: Al Futtaim Construction LLC
+Client: Dubai Properties Group
+Contract Value: USD 25,000,000
+Contract Date: January 15, 2026
+Commencement Date: February 1, 2026
+Completion Date: July 31, 2027
+Contract Duration: 18 months
+Scope of Work:
+Design, build and commission a 35-storey residential tower
+inclu
+
+--- Page 2 (859 chars) ---
+WORK BREAKDOWN STRUCTURE
+Phase 1: Site Preparation and Excavation
+Duration: 6 weeks | Budget: USD 1,200,000 | Start: Week 0
+Phase 2: Foundation and Substructure
+Duration: 8 weeks | Budget: USD 2,800,000 | Start: Week 6
+Phase 3: Superstructure Concrete Frame
+Duration: 16 weeks | Budget: USD 5,500,000 | Start: Week 14
+Phase 4: MEP Rough-In
+Duration: 12 weeks | Budget: USD 3,200,000 | Start: Week 22
+
+
+--- Page 3 (750 chars) ---
+PROJECT SCHEDULE MILESTONES
+M1: Site Handover and Mobilization
+Target: February 2026 | Expected: 0% complete
+M2: Excavation Complete
+Target: March 2026 | Expected: 10% complete
+M3: Foundation Complete
+Target: May 2026 | Expected: 25% complete
+M4: Superstructure RC Complete
+Target: August 2026 | Expected: 45% complete
+M5: Facade Installation Complete
+Target: November 2026 | Expected: 60% complete
+M
+
+--- Page 4 (427 chars) ---
+BUDGET BREAKDOWN
+Total Project Budget: USD 25,000,000
+Site Preparation and Excavation USD 1,200,000
+Foundation and Substructure USD 2,800,000
+Superstructure Concrete Frame USD 5,500,000
+MEP Rough-In USD 3,200,000
+Facade and Glazing USD 4,000,000
+Interior Fit-Out USD 4,500,000
+MEP Final Fix and Testing USD 1,800,000
+Landscaping and External Works USD 1,200,000
+Commissioning and Handover USD 800,000
+
+--- Page 5 (674 chars) ---
+BILL OF QUANTITIES
+Earthworks: Excavation 15000 m3 at USD 18/m3 = USD 270,000
+Earthworks: Backfill 8000 m3 at USD 12/m3 = USD 96,000
+Concrete: Foundation 3500 m3 at USD 180/m3 = USD 630,000
+Concrete: Columns 2200 m3 at USD 220/m3 = USD 484,000
+Concrete: Slabs 4800 m3 at USD 200/m3 = USD 960,000
+Reinforcement Steel: 2800 tonnes at USD 850/t = USD 2,380,000
+Formwork: 45000 m2 at USD 35/m2 = USD 1,57
+
