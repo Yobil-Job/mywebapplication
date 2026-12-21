@@ -50,15 +50,15 @@ python -m uvicorn app.main:app --port 8000 --reload
 Create `Backend/.env` with these exact values:
 ```env
 DATABASE_URL=sqlite+aiosqlite:///./sitesense.db
-JWT_SECRET=sitesense-hackathon-secret-key-2026
+JWT_SECRET=replace-with-a-strong-random-secret
 JWT_ALGORITHM=HS256
 JWT_EXPIRY_HOURS=24
-OPENAI_API_KEY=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
+OPENAI_API_KEY=your-github-models-token
 OPENAI_API_BASE=https://models.inference.ai.azure.com
 OPENAI_MODEL=gpt-4o
 CLOUDINARY_CLOUD_NAME=drpxtiiab
-CLOUDINARY_API_KEY=622557453575774
-CLOUDINARY_API_SECRET=-rtTSwO4WArfH1unLruiiLUMmVc
+CLOUDINARY_API_KEY=your-cloudinary-api-key
+CLOUDINARY_API_SECRET=your-cloudinary-api-secret
 ```
 
 ### Quick Test
@@ -107,7 +107,7 @@ pip install openai httpx
 python -c "
 import httpx
 r = httpx.post('https://models.inference.ai.azure.com/chat/completions',
-    headers={'Authorization': 'Bearer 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'},
+    headers={'Authorization': 'Bearer YOUR_GITHUB_MODELS_TOKEN'},
     json={'model': 'gpt-4o', 'messages': [{'role': 'user', 'content': 'Say hello'}], 'max_tokens': 10})
 print(r.json()['choices'][0]['message']['content'])
 "
