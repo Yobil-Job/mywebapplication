@@ -50,15 +50,15 @@ python -m uvicorn app.main:app --port 8000 --reload
 Create `Backend/.env` with these exact values:
 ```env
 DATABASE_URL=sqlite+aiosqlite:///./sitesense.db
-JWT_SECRET=replace-with-a-strong-random-secret
+JWT_SECRET=YOUR_RANDOM_JWT_SECRET
 JWT_ALGORITHM=HS256
 JWT_EXPIRY_HOURS=24
 OPENAI_API_KEY=your-github-models-token
 OPENAI_API_BASE=https://models.inference.ai.azure.com
 OPENAI_MODEL=gpt-4o
 CLOUDINARY_CLOUD_NAME=drpxtiiab
-CLOUDINARY_API_KEY=your-cloudinary-api-key
-CLOUDINARY_API_SECRET=your-cloudinary-api-secret
+CLOUDINARY_API_KEY=YOUR_CLOUDINARY_API_KEY
+CLOUDINARY_API_SECRET=YOUR_CLOUDINARY_API_SECRET
 ```
 
 ### Quick Test
